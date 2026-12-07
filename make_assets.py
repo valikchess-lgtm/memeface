@@ -143,4 +143,4 @@ d.rectangle([30 * S, 200 * S, 482 * S, 250 * S], fill=(255, 200, 40), outline=(1
 for x, c in ((120, (220, 40, 60)), (256, (60, 120, 230)), (392, (40, 190, 110))):
     d.ellipse([(x - 22) * S, 205 * S, (x + 22) * S, 245 * S], fill=c)
 save(img, "head_crown.png")
-print("Готово:", OUT, sorted(os.listdir(OUT)))
+print("Done:", len(os.listdir(OUT)), "files")
